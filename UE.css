@@ -186,6 +186,12 @@ button { font: inherit; }
 .button-light { position: relative; z-index: 1; flex-shrink: 0; color: var(--green-dark); background: var(--white); border-color: var(--white); }
 .button-light:hover { color: var(--white); background: var(--green-dark); }
 .signup-decoration { position: absolute; right: 22%; bottom: -155px; color: rgb(255 255 255 / 7%); font: 400 400px/1 var(--font-display); transform: rotate(-20deg); }
+.course-promo { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 24px; padding: 32px 38px; background: var(--white); border: 1px solid var(--line); }
+.course-promo > div { max-width: 570px; }
+.course-promo .eyebrow { margin-bottom: 10px; }
+.course-promo h2 { margin: 0; font: 700 22px/1.3 var(--font-display); letter-spacing: -.04em; }
+.course-promo p:last-child { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.course-promo .button { flex-shrink: 0; }
 .registration-form { margin-top: 24px; padding: 42px; background: var(--white); border: 1px solid var(--line); }
 .registration-form[hidden] { display: none; }
 .registration-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 30px; }
@@ -258,6 +264,8 @@ button { font: inherit; }
   .signup-panel { align-items: start; flex-direction: column; gap: 24px; padding: 37px 25px; }
   .signup h2 { font-size: 34px; }
   .signup-decoration { right: -70px; bottom: -100px; font-size: 290px; }
+  .course-promo { align-items: start; flex-direction: column; gap: 20px; padding: 27px 22px; }
+  .course-promo .button { width: 100%; }
   .registration-form { margin-top: 16px; padding: 28px 16px; }
   .registration-heading { align-items: start; flex-direction: column; gap: 12px; }
   .google-form-frame iframe { height: 1900px; }
